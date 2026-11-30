@@ -1,0 +1,16 @@
+bin/
+obj/
+.vs/
+.dotnet/
+.packages/
+.nuget-http/
+发布/
+验证/
+录像/
+诊断日志/
+设置.json
+错误日志.txt
+*.user
+*.suo
+*.zip
+*.mp4
